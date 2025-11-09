@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PHP Blog Application (HTML/CSS/JS + PHP + MySQL)
 
 This is a simple blog platform with user authentication and blog CRUD.
@@ -119,3 +120,7 @@ RewriteRule ^$ public/index.html [L]
 - Login state not persisting: ensure sessions are enabled and cookies are allowed; verify domain is consistent (`www` vs apex`).
 - DB connection failed: verify credentials, remote DB access permissions, and correct host/port.
 
+=======
+# Article-Vault-
+Blog site using html, css, php, js and mysql
+>>>>>>> d8d2b99ff20649a66a74ab6ea7f2d1b146aa7769

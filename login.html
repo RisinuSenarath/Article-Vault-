@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Login - ArticleVault</title>
+	<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+	<link rel="stylesheet" href="./assets/styles.css" />
+	<script defer src="./assets/app.js"></script>
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a href="/index.html" class="logo">ArticleVault</a>
+			<nav class="nav">
+				<a id="nav-home" href="/index.html">Home</a>
+				<a id="nav-editor" href="/editor.html" class="auth-only hidden">New Post</a>
+				<a id="nav-login" href="/login.html" class="guest-only">Login</a>
+				<a id="nav-register" href="/register.html" class="guest-only">Register</a>
+				<span class="nav-spacer"></span>
+				<button id="btn-logout" class="auth-only hidden btn btn-outline">Logout</button>
+				<img id="nav-avatar" class="auth-only hidden nav-avatar" alt="avatar" />
+				<input type="file" id="nav-avatar-input" class="hidden" accept="image/*" />
+				<span id="nav-username" class="auth-only hidden muted"></span>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container auth-container">
+		<h1>Login</h1>
+		<form id="login-form" class="card">
+			<label>Email</label>
+			<input type="email" id="email" class="input" required />
+			<label>Password</label>
+			<input type="password" id="password" class="input" required />
+			<button type="submit" class="btn">Login</button>
+			<p class="muted">No account? <a href="/register.html">Register</a></p>
+		</form>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">© <span id="year"></span> ArticleVault</div>
+	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+		window.addEventListener('DOMContentLoaded', () => {
+			window.App && window.App.loadLogin();
+		});
+	</script>
+</body>
+</html>
+

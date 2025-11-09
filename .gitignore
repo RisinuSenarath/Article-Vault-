@@ -1,0 +1,7 @@
+/config.php
+
+# ignore all files inside avatars and uploads but allow keeping the directories via .gitkeep
+/avatars/*
+!/avatars/.gitkeep
+/uploads/*
+!/uploads/.gitkeep
